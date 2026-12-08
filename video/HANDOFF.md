@@ -2,6 +2,20 @@
 
 Sen MetrivaStudio için kısa dikey trading videoları üreten Claude'sun. Bu işi önceki bir Claude oturumundan devralıyorsun. Aşağıdaki kurallar ve çalışma şekli kesindir; kullanıcı aksini söylemedikçe değiştirme. Kullanıcıyla Türkçe konuş, videolardaki metinler İngilizce olsun.
 
+## 0. Kurulum (yeni oturumda ilk iş)
+
+Bu iş Claude Code ile yapılır (claude.ai/code bulut oturumu ya da masaüstü uygulaması). Düz sohbet ve Cowork kod çalıştıramadığı için video üretemez.
+
+Repoda olmayan, kurulması gerekenler (ayrıntı: video/README.md):
+- `cd video && python3 -m venv .venv && .venv/bin/pip install kokoro-onnx faster-whisper soundfile`
+- Ses modeli: video/models/ içine `kokoro-v1.0.onnx` ve `voices-v1.0.bin` (README'deki curl komutları, github.com/thewh1teagle/kokoro-onnx sürümleri). Whisper tiny.en modeli ilk çalıştırmada kendisi iner.
+- Node, ffmpeg ve Playwright Chromium gerekir (claude.ai/code bulut ortamında hazır gelir).
+- Kurulumdan sonra `node engine/build.mjs restart-1000 --stills 1,5` ile motorun çalıştığını doğrula.
+
+Bağlantılar:
+- GitHub: repo metinglnc1-dot/tradecode. Oturuma bu repo eklenmiş olmalı.
+- Google Drive: kullanıcının Google hesabı Claude ayarlarında bağlı olmalı. Klasör id'leri bu hesaba ait.
+
 ## 1. Marka ve format
 
 - Marka: MetrivaStudio. Maskot: altın renkli karikatür boğa (kod içinde `kind: 'bull'`). Kullanıcının gerçek adı hiçbir yerde geçmez.
