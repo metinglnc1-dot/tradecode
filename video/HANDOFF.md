@@ -92,7 +92,21 @@ Kullanıcı Instagram ekran kaydı gönderiyor ve "bunu maskotumuzla yap" diyor.
 
 ## 8. Durum (8 Aralık 2026)
 
-"Onaylandı" klasöründe (paylaşıma hazır, açıklamalarıyla):
+"Onaylandı" klasöründe (paylaşıma hazır, açıklamalarıyla; toplam 18 video):
+
+İlk iki parti (11-12 Kasım, sesli):
+- two-scalpers: Same $1,000. Two scalpers. (komisyon farkı)
+- four-traders: 4 traders. 5 losses in a row.
+- minus-fifty-v2: The -50% trap
+- enter-here-v2: Would you enter here?
+- fee-goblin-v2: The fee goblin
+- three-questions: Answer these 3 before the chart opens
+- sell-winners: You sell winners too early
+- timeframes: Same candle, 3 timeframes
+- ninety-seven: 97 out of 100
+- leverage-exit: Leverage changes your exit (ürün: Trading Journal App)
+
+Son parti (13-17 Kasım, sesli):
 - idea01-restart-1000: If I had to restart with $1,000
 - idea03-win-rate-trap: A 30% win rate can beat 70%
 - idea04-five-candles: 5 candles. Which one didn't you know?
